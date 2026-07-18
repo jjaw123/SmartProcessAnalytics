@@ -1,0 +1,13 @@
+{
+    "PLS": {
+        "general_hyper": {
+            "SPA version": "1.5.0",
+            "CV method": "KFold",
+            "Number of folds (K)": 5,
+            "Robust priority": false,
+            "Train data": "File named 'CCPP_train.csv' with shape (7654, 4)",
+            "Test data": "File named 'CCPP_test.csv' with shape (1914, 4)"
+        },
+        "model_hyper": {
+            "K": 4,
+            "eta": 

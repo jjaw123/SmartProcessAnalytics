@@ -1,0 +1,4 @@
+Running model RFRF: Beginning fold 1RF: Beginning fold 2RF: Beginning fold 3RF: Beginning fold 4RF: Beginning fold 5Completed model RF
+The best model is RF. View its results via fitting_result["RF"] or by opening the SPA_results json/pickle files.
+Train set: RMSE = 2.9409 | Mean relative error = 0.0047
+Test set : RMSE = 3.4493 | Mean relative error = 0.0057

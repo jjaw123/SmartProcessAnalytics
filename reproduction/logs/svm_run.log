@@ -1,0 +1,4 @@
+Running model SVMSVM: Beginning fold 1SVM: Beginning fold 2SVM: Beginning fold 3SVM: Beginning fold 4SVM: Beginning fold 5Completed model SVM
+The best model is SVM. View its results via fitting_result["SVM"] or by opening the SPA_results json/pickle files.
+Train set: RMSE = 3.9446 | Mean relative error = 0.0065
+Test set : RMSE = 3.8905 | Mean relative error = 0.0066

@@ -20,7 +20,7 @@ setup(
         'seaborn>=0.11.2',
         'openpyxl>=3.0.9',
         'xlrd>=2.0.1',
-        'ace-cream>=0.4', # Comment out this line if you are on Windows and having trouble installing ace-cream.
+        # 'ace-cream>=0.4', # Comment out this line if you are on Windows and having trouble installing ace-cream.
         'torch>=2.0.0'
         ],
     )
